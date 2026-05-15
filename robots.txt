@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stahe.github.io/zh-javaee-juin-2012/sitemap.xml
