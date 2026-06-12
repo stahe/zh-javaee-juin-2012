@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/zh-javaee-juin-2012/i-6-an---iang-web-engihengaoaneng-jsfejb-iaouhong.html">
+        <link rel="canonical" href="https://stahe.github.io/zh-javaee-juin-2012/i-6-an---iang-web-engihengaoanengiaouhong-jsf--ejb.html">
       
       
-        <link rel="prev" href="i-5-an---pam-web--jsf-ingonghengu.html">
+        <link rel="prev" href="i-5-an---web-ingonghengu-pam--jsf.html">
       
       
-        <link rel="next" href="anen-7---uohiuuoeiane-pam-web-ingonghengu.html">
+        <link rel="next" href="i-7-an---pam-uohiuuoeian-web-ingonghengu.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>11. 第 6 版 - 将 Web 层集成到三层 JSF/EJB 架构中 - 使用 NetBeans IDE 和 GlassFish 应用服务器入门 Java EE</title>
+        <title>11. 第 6 版 - 将 Web 层集成到三层架构中 JSF / EJB - 使用 NetBeans IDE 和 GlassFish 应用服务器入门 Java EE</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#11-6-web-jsfejb" class="md-skip">
+        <a href="#11-6-web-jsf-ejb" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              11. 第 6 版 - 将 Web 层集成到三层 JSF/EJB 架构中
+              11. 第 6 版 - 将 Web 层集成到三层架构中 JSF / EJB
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="javaingonghengueenengiaou.html" class="md-nav__link">
+      <a href="enengjavaingonghenguiaou.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Java应用程序的分层架构
+    2. 分层Java应用程序架构
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="enenhonghiongeongu.html" class="md-nav__link">
+      <a href="enenuoongongu.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. 本文中使用的工具
+    3. 本文所用工具
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="jpa-aihu.html" class="md-nav__link">
+      <a href="jpa-ianaoiehao-.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. JPA ：概述
+    4. JPA 简要介绍 
   
 
     
@@ -411,14 +413,14 @@
   
   
     <li class="md-nav__item">
-      <a href="anen-1spring--jpa-iaou.html" class="md-nav__link">
+      <a href="anen-1spring-iaou--jpa.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. 版本 1：Spring / JPA 架构
+    5. 版本 1：Spring 架构 / JPA
   
 
     
@@ -465,14 +467,14 @@
   
   
     <li class="md-nav__item">
-      <a href="anen-3iang-pam-ingonghenguihiao-glassfish-ingonguui.html" class="md-nav__link">
+      <a href="i-3-aniang-pam-ingonghenguihiao-glassfish-ingonguui.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. 版本 3：将 PAM 应用程序移植到 GlassFish 应用服务器
+    7. 第 3 版：将 PAM 应用程序移植到 Glassfish 应用服务器
   
 
     
@@ -492,14 +494,14 @@
   
   
     <li class="md-nav__item">
-      <a href="i-4-an---web-uuiaouhongeeuuanuui.html" class="md-nav__link">
+      <a href="i-4-an---web-uuiaouhongeeuuanuuiohi.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. 第 4 版 – Web 服务架构中的客户端/服务器
+    8. 第 4 版 – Web 服务架构中的客户端/服务器模式
   
 
     
@@ -546,14 +548,14 @@
   
   
     <li class="md-nav__item">
-      <a href="i-5-an---pam-web--jsf-ingonghengu.html" class="md-nav__link">
+      <a href="i-5-an---web-ingonghengu-pam--jsf.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. 第 5 版 - PAM Web / JSF 应用程序
+    10. 第 5 版 - Web 应用程序 PAM / JSF
   
 
     
@@ -589,7 +591,7 @@
   <span class="md-ellipsis">
     
   
-    11. 第 6 版 - 将 Web 层集成到三层 JSF/EJB 架构中
+    11. 第 6 版 - 将 Web 层集成到三层架构中 JSF / EJB
   
 
     
@@ -600,14 +602,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="i-6-an---iang-web-engihengaoaneng-jsfejb-iaouhong.html" class="md-nav__link md-nav__link--active">
+      <a href="i-6-an---iang-web-engihengaoanengiaouhong-jsf--ejb.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. 第 6 版 - 将 Web 层集成到三层 JSF/EJB 架构中
+    11. 第 6 版 - 将 Web 层集成到三层架构中 JSF / EJB
   
 
     
@@ -644,10 +646,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#112-web-netbeans" class="md-nav__link">
+  <a href="#112-webnetbeans" class="md-nav__link">
     <span class="md-ellipsis">
       
-        11.2. Web 层的 NetBeans 项目
+        11.2. Web层的NetBeans项目
       
     </span>
   </a>
@@ -680,14 +682,14 @@
   
   
     <li class="md-nav__item">
-      <a href="anen-7---uohiuuoeiane-pam-web-ingonghengu.html" class="md-nav__link">
+      <a href="i-7-an---pam-uohiuuoeian-web-ingonghengu.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. 版本 7 - 多视图/多页面的 PAM Web 应用程序
+    12. 第 7 版 - PAM 多视图/多页面 Web 应用程序
   
 
     
@@ -707,14 +709,14 @@
   
   
     <li class="md-nav__item">
-      <a href="i-8-aniangingonghenguihiao-spring--tomcat-uaning.html" class="md-nav__link">
+      <a href="i-8-aniangingonghenguihiao-spring--tomcat-uaninghong.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. 第 8 版：将应用程序移植到 Spring / Tomcat 环境
+    13. 第 8 版：将应用程序移植到 Spring / Tomcat 环境中
   
 
     
@@ -741,7 +743,7 @@
   <span class="md-ellipsis">
     
   
-    14. 第 9 版：使用 PrimeFaces 实现 Web 层
+    14. 第 9 版：使用 Primefaces 实现 Web 层
   
 
     
@@ -771,69 +773,61 @@
 
 
 
-<p><a id="refheading87567112820228"></a>
-<a id="integration-jsf-ejb-1"></a></p>
-<h1 id="11-6-web-jsfejb">11. <span style="color: #365f91">第 6 版 - 将 Web 层集成到三层 JSF/EJB 架构中</span></h1>
-<p><a id="refheading87569112820228"></a></p>
+<p><span id="refheading87567112820228" name="refheading87567112820228" class="odt-bookmark-anchor"></span>
+<span id="integration-jsf-ejb-1" name="integration-jsf-ejb-1" class="odt-bookmark-anchor"></span></p>
+<h1 id="11-6-web-jsf-ejb">11. <span style="color: #365f91"><strong>第 6 版 -</strong> <strong>将 Web 层集成到三层架构中 JSF / EJB</strong></span></h1>
+<p><span id="refheading87569112820228" name="refheading87569112820228" class="odt-bookmark-anchor"></span></p>
 <h2 id="111">11.1. <span style="color: #4f81bd">应用程序架构</span></h2>
-<p>先前 Web 应用程序的架构如下：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003DE0000015FF05E684A.png" width="495" height="175" style="display:inline-block; margin:4px;width:13.097cm;height:4.643cm;" class="odt-zoomable" data-zoom-src="images/10000000000003DE0000015FF05E684A.png" /></td></tr></table>
+<p>之前的 Web 应用程序架构如下：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003DE0000015FF05E684A.png" width="495" height="176" style="display:inline-block; margin:4px;width:13.097cm;height:4.644cm;" class="odt-zoomable" data-zoom-src="images/10000000000003DE0000015FF05E684A.png" /></td></tr></table>
 
-<p>我们在第<a href="#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a> 节中，用 EJB 实现的 [业务、DAO、JPA] 层替换了模拟的 [业务] 层：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000045300000161BAD25DD6.png" width="554" height="177" style="display:inline-block; margin:4px;width:14.646cm;height:4.671cm;" class="odt-zoomable" data-zoom-src="images/100000000000045300000161BAD25DD6.png" /></td></tr></table>
+<p>我们将模拟的 [métier] 层，替换为第<a href="i-3-aniang-pam-ingonghenguihiao-glassfish-ingonguui.html#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a> 节中通过 EJB 实现的 [métier, DAO, jpa] 层：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000045300000161BAD25DD6.png" width="554" height="177" style="display:inline-block; margin:4px;width:14.646cm;height:4.671cm;" class="odt-zoomable" data-zoom-src="images/100000000000045300000161BAD25DD6.png" /></td></tr></table>
 
-<p><a id="refheading87571112820228"></a></p>
-<h2 id="112-web-netbeans">11.2. <span style="color: #4f81bd">Web 层的 NetBeans 项目</span></h2>
-<p>Web 2.0 版的 NetBeans 项目是通过复制之前的项目创建的：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000497000002C7D3111BD5.png" width="588" height="356" style="display:inline-block; margin:4px;width:15.545cm;height:9.407cm;" class="odt-zoomable" data-zoom-src="images/1000000000000497000002C7D3111BD5.png" /></td></tr></table>
+<p><span id="refheading87571112820228" name="refheading87571112820228" class="odt-bookmark-anchor"></span></p>
+<h2 id="112-webnetbeans">11.2. <span style="color: #4f81bd">Web层的NetBeans项目</span></h2>
+<p>Web 版本 2 的 NetBeans 项目是通过复制前一个项目获得的：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000497000002C7D3111BD5.png" width="588" height="356" style="display:inline-block; margin:4px;width:15.545cm;height:9.407cm;" class="odt-zoomable" data-zoom-src="images/1000000000000497000002C7D3111BD5.png" /></td></tr></table>
 
 <ul>
-  <li>[1]：复制新项目并将其粘贴到 [项目] 选项卡中，
+  <li>[1]：将新项目复制并粘贴到 [Projects] 选项卡中，
   </li>
-  <li>[2]：为其命名并设置文件夹，
+  <li>[2]：为其命名并指定文件夹，
   </li>
   <li>[3]：项目已创建，
   </li>
 </ul>
 
-<p>新项目与旧项目名称相同。我们修改如下：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000431000002E43405DF57.png" width="537" height="370" style="display:inline-block; margin:4px;width:14.196cm;height:9.79cm;" class="odt-zoomable" data-zoom-src="images/1000000000000431000002E43405DF57.png" /></td></tr></table>
+<p>新项目与旧项目名称相同。我们修改这一点：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000431000002E43405DF57.png" width="537" height="370" style="display:inline-block; margin:4px;width:14.196cm;height:9.79cm;" class="odt-zoomable" data-zoom-src="images/1000000000000431000002E43405DF57.png" /></td></tr></table>
 
 <ul>
-  <li>[4]: 重命名项目，
+  <li>[4]：我们将该项目重命名为，
   </li>
-  <li>[5]: 更改其名称以及 artifactID。
+  <li>[5]：将其名称以及artifactID的名称一并更改。
   </li>
 </ul>
 
-<p>为了使该 Web 层适应新环境，我们需要进行一些调整：必须将模拟的 [business] 层替换为<a href="#serveur-ejb-sunas9"><u><span style="color: #0563c1">第 7.1</span></u></a> 节中构建的服务器中的 [business, DAO, JPA] 层。为此，我们需要做两件事：</p>
+<p>为了使该Web层适应新环境，只需进行少量修改：模拟的[metier]层需替换为<a href="i-3-aniang-pam-ingonghenguihiao-glassfish-ingonguui.html#serveur-ejb-sunas9"><u><span style="color: #0563c1">第7.1</span></u></a>节中构建的服务器上的[metier, DAO, jpa]层。为此，我们将进行两项操作：</p>
 <ul>
-  <li>删除之前项目中存在的 [exception, business, jpa] 包。
+  <li>删除之前项目中存在的 [exception, metier, jpa] 包。
   </li>
-  <li>为弥补这一删除，我们将第<a href="#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a> 节中构建的 EJB 服务器项目添加到 Web 项目的依赖项中。
+  <li>为弥补此删除操作，我们将第<a href="i-3-aniang-pam-ingonghenguihiao-glassfish-ingonguui.html#serveur-ejb-sunas9"><u><span style="color: #0563c1"> 7.1</span></u></a> 节中构建的 EJB 服务器项目添加到 Web 项目的依赖项中。
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000052B0000017B70B2923F.png" width="662" height="190" style="display:inline-block; margin:4px;width:17.503cm;height:5.015cm;" class="odt-zoomable" data-zoom-src="images/100000000000052B0000017B70B2923F.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000052B0000017B70B2923F.png" width="662" height="190" style="display:inline-block; margin:4px;width:17.503cm;height:5.015cm;" class="odt-zoomable" data-zoom-src="images/100000000000052B0000017B70B2923F.png" /></td></tr></table>
 
 <ul>
-  <li>在 [1] 中，我们将一个依赖项添加到项目中，
+  <li>在 [1] 中，为项目添加依赖项，
   </li>
-  <li>在 [2] 中，我们为 [business] 层选择 Maven 项目。在 [3] 中，我们指定其类型，在 [4] 中指定其作用域。作用域设置为 `<i>provided</i>`，以表明它将由运行时环境提供给 Web 模块。稍后我们将看到，它将由一个企业应用程序提供，
+  <li>在 [2] 中，选择 [métier] 层的 Maven 项目。在 [3] 中，指定其类型；在 [4] 中，指定其作用域。 其作用域为 provided，表示该依赖项（<i>provided</i>）将由其运行环境提供给 Web 模块。稍后我们将看到，该依赖项将由企业应用程序提供，
   </li>
-  <li>在 [5] 中，已添加了该依赖项。
+  <li>在 [5] 中，该依赖项已被添加。
   </li>
 </ul>
 
-<p>此时 [pom.xml] 文件如下所示：</p>
-<div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">boolean</span><span style="color:#000000"> </span><span style="color:#0000c0">viewInfosIsRendered</span><span style="color:#000000">;</span></span></span>
-</code></pre></div>
-
-<p>现在我们可以移除 [business] 层中不再需要的包：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000018E000000F41C10AFE4.png" width="279" height="171" style="display:inline-block; margin:4px;width:7.37cm;height:4.517cm;" class="odt-zoomable" data-zoom-src="images/100000000000018E000000F41C10AFE4.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
-
-<p>我们还需要修改 [Form.java] Bean 中的代码：</p>
+<p>文件 [pom.xml] 内容如下：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
@@ -852,100 +846,121 @@
 <span class="odt-code-line"><span class="odt-code-line-content"> <span style="color:#000000"> </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>第 7 行实例化了模拟的 [business] 层。现在它必须引用实际的 [business] 层。之前的代码变为如下所示：</p>
+<p>现在我们可以删除 [métier] 层中不再需要的包：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000018E000000F41C10AFE4.png" width="279" height="171" style="display:inline-block; margin:4px;width:7.37cm;height:4.521cm;" class="odt-zoomable" data-zoom-src="images/100000000000018E000000F41C10AFE4.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
+
+<p>我们还需要修改 Bean [Form.java] 的代码：</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-csharp">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Form {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Form() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// business layer</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 业务层</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> IMetierLocal metier=</span><span style="font-weight:bold;color:#7f0055">new</span><span style="color:#000000"> Metier();</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// form fields</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 表单字段</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">...</span></span>
 </code></pre></div>
 
-<p>第 7 行：<strong>@EJB</strong> 注解指示将执行 Web 层的 Servlet 容器，将实现本地接口 <em>IMetierLocal</em> 的 EJB 注入第 8 行的业务字段中。</p>
-<p>为什么使用本地接口 <em>IMetierLocal</em> 而不是 <em>IMetierRemote</em> 接口？因为 Web 层和 EJB 层运行在同一个 JVM 中：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000046700000199934CF91D.png" width="564" height="205" style="display:inline-block; margin:4px;width:14.91cm;height:5.412cm;" class="odt-zoomable" data-zoom-src="images/100000000000046700000199934CF91D.png" /></td></tr></table>
+<p>第 7 行原本实例化了模拟的 [métier] 层。现在它必须引用实际的 [métier] 层。之前的代码变为如下：</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Form {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Form() {</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 业务层</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  @EJB</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> IMetierLocal metier;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 表单字段</span></span></span>
+</code></pre></div>
 
-<p>Servlet 容器中的类可以直接引用 EJB 容器中的 EJB 类。</p>
-<p>就这样。我们的 Web 层已经准备就绪。之所以能如此简单地完成转换，是因为我们事先通过一个符合 <em>IMetierLocal</em> 接口的类来模拟 [业务] 层，而该接口是由实际的 [业务] 层所实现的。</p>
-<p><a id="refheading87573112820228"></a></p>
+<p>第 7 行，注解 <strong>@EJB</strong> 指示将执行 Web 层的 Servlet 容器，向第 8 层的 <em>metier</em> 字段中注入 实现本地接口 <em>IMetierLocal</em> 的 EJB。</p>
+<p>为什么使用本地接口 <em>IMetierLocal</em> 而不是接口 <em>IMetierRemote</em>？因为 Web 层和 EJB 层在同一个 JVM 中运行：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000046700000199934CF91D.png" width="564" height="205" style="display:inline-block; margin:4px;width:14.91cm;height:5.412cm;" class="odt-zoomable" data-zoom-src="images/100000000000046700000199934CF91D.png" /></td></tr></table>
+
+<p>Servlet 容器的类可以直接引用 EJB 容器中的 EJB 类。</p>
+<p>就这样。我们的 Web 层已经准备就绪。这次转换之所以简单，是因为我们事先通过一个类模拟了 [métier] 层，该类遵循了由实际的 [métier] 层实现的 <em>IMetierLocal</em> 接口。</p>
+<p><span id="refheading87573112820228" name="refheading87573112820228" class="odt-bookmark-anchor"></span></p>
 <h2 id="113-netbeans">11.3. <span style="color: #4f81bd">企业应用程序的 NetBeans 项目</span></h2>
-<p>企业应用程序允许将应用程序的[Web]层和EJB层同时部署在应用服务器上，分别位于Servlet容器和EJB容器中。</p>
-<p>我们按以下步骤进行：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000004F6000001564302CEC5.png" width="635" height="171" style="display:inline-block; margin:4px;width:16.801cm;height:4.524cm;" class="odt-zoomable" data-zoom-src="images/10000000000004F6000001564302CEC5.png" /></td></tr></table>
+<p>企业应用程序支持将应用程序的 [web] 层和 EJB 层同时部署到应用服务器上，分别位于 Servlet 容器和 EJB 容器中。</p>
+<p>操作步骤如下：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004F6000001564302CEC5.png" width="635" height="171" style="display:inline-block; margin:4px;width:16.801cm;height:4.524cm;" class="odt-zoomable" data-zoom-src="images/10000000000004F6000001564302CEC5.png" /></td></tr></table>
 
 <ul>
-  <li>在 [1] 中，我们创建一个新项目
+  <li>在 [1] 中，创建一个新项目
   </li>
-  <li>在 [2] 中，选择 [Maven] 类别
+  <li>在 [2] 中，选择类别 [Maven]
   </li>
-  <li>在 [3] 中，选择 [企业应用程序] 类型
+  <li>在 [3] 中，选择类型 [Enterprise Application]
   </li>
   <li>在 [4] 中，为项目命名
   </li>
 </ul>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000002D100000108978FF955.png" width="361" height="132" style="display:inline-block; margin:4px;width:9.539cm;height:3.493cm;" class="odt-zoomable" data-zoom-src="images/10000000000002D100000108978FF955.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002D100000108978FF955.png" width="361" height="132" style="display:inline-block; margin:4px;width:9.539cm;height:3.493cm;" class="odt-zoomable" data-zoom-src="images/10000000000002D100000108978FF955.png" /></td></tr></table>
 
 <ul>
-  <li>在[5]中，我们选择了Java EE 6
+  <li>在 [5] 中，我们选择 Java EE 6
   </li>
-  <li>在[6]中，一个企业项目最多可包含两种类型的模块：
+  <li>为 [6]，一个企业项目最多可包含两种类型的模块：
     <ul>
       <li>一个 <b>EJB</b> 模块
       </li>
-      <li>一个 <b>Web</b> 模块
+      <li>一个<b>Web</b>模块
       </li>
     </ul>
   </li>
 </ul>
 
-<p>在创建企业项目时，您可以要求创建这两个模块，它们初始状态为空。企业项目仅用于部署其包含的模块。除此之外，它只是一个空壳。在此，我们希望部署：</p>
+<p>在创建企业项目的同时，可以要求创建这两个模块，它们在初始阶段是空的。企业项目仅用于部署其所属的模块。除此之外，它只是一个空壳。在此，我们希望部署：</p>
 <ul>
-  <li>一个现有的 Web 模块 [mv-pam-jsf2-alone]。因此，无需创建新的 Web 模块。
+  <li>一个现有的 Web 模块 [mv-pam-jsf2-alone]。因此无需创建新的 Web 模块。
   </li>
-  <li>一个现有的 EJB 模块 [mv-pam-ejb-metier-dao-eclipselink]。同样，这里也不需要创建新的模块。
+  <li>一个现有的 EJB 模块（即 [mv-pam-ejb-metier-dao-eclipselink]）。同样，此处也无需创建新模块。
   </li>
 </ul>
 
-<p>在 [6] 中，我们创建了一个不包含模块的企业项目。我们将稍后为其添加 <strong>Web</strong> 模块和 <strong>EJB</strong> 模块。</p>
+<p>在 [6] 中，我们创建了一个不包含模块的企业项目。稍后我们将为其添加 <strong>Web</strong> 模块和 <strong>EJB</strong> 模块。</p>
 <ul>
-  <li>在 [7] 中，已创建了两个 Maven 项目。带有 <b>.ear</b> 后缀的是企业项目。另一个项目是前者的父 Maven 项目。我们在此不涉及该项目。
+  <li>在 [7] 中，已创建了两个 Maven 项目。企业项目是后缀为 <b>ear</b> 的那个。另一个项目是前者的父 Maven 项目。我们暂不处理它。
   </li>
 </ul>
 
 <p>我们将 Web 模块和 EJB 模块添加到企业项目中：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000052B00000170E5139430.png" width="662" height="184" style="display:inline-block; margin:4px;width:17.503cm;height:4.868cm;" class="odt-zoomable" data-zoom-src="images/100000000000052B00000170E5139430.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000052B00000170E5139430.png" width="662" height="184" style="display:inline-block; margin:4px;width:17.503cm;height:4.868cm;" class="odt-zoomable" data-zoom-src="images/100000000000052B00000170E5139430.png" /></td></tr></table>
 
 <ul>
-  <li>在 [1] 中，添加一个新依赖项，
+  <li>在 [1] 中，添加了一个新依赖项，
   </li>
-  <li>在 [2] 中，添加 EJB 项目 [mv-pam-ejb-metier-dao-eclipselink]。请注意其 <i>EJB</i> 类型，
+  <li>在 [2] 中，添加项目 EJB [mv-pam-ejb-metier-dao-eclipselink]。请注意其类型<i>为 </i>ejb，
   </li>
   <li>在 [3] 中，添加 Web 项目 [mv-pam-jsf2-ejb]。请注意其类型为 <i>war</i>。
   </li>
 </ul>
 
-<p>此时 [pom.xml] 文件如下：</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-java">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> </span><span style="font-weight:bold;color:#7f0055">class</span><span style="color:#000000"> Form {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="font-weight:bold;color:#7f0055">public</span><span style="color:#000000"> Form() {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// business layer</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  @EJB</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#000000">  </span><span style="font-weight:bold;color:#7f0055">private</span><span style="color:#000000"> IMetierLocal metier;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// form fields</span></span></span>
+<p>文件 [pom.xml] 内容如下：</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span><span style="color:#000000">${project.groupId}</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span><span style="color:#000000">mv-pam-ejb-metier-dao-eclipselink</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span><span style="color:#000000">${project.version}</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">type</span><span style="color:#008080">&gt;</span><span style="color:#000000">ejb</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">type</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span><span style="color:#000000">${project.groupId}</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">groupId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span><span style="color:#000000">mv-pam-jsf2-ejb</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">artifactId</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span><span style="color:#000000">${project.version}</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">version</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">type</span><span style="color:#008080">&gt;</span><span style="color:#000000">war</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">type</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependency</span><span style="color:#008080">&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">dependencies</span><span style="color:#008080">&gt;</span></span></span>
 </code></pre></div>
 
-<p>在部署企业应用程序 [mv-pam-webapp-ear] 之前，请确保 MySQL 数据库 [dbpam_eclipselink] 已存在且已填充数据。完成此操作后，即可部署企业应用程序 [mv-pam-webapp-ear]：</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000323000001764610323D.png" width="402" height="187" style="display:inline-block; margin:4px;width:10.624cm;height:4.948cm;" class="odt-zoomable" data-zoom-src="images/1000000000000323000001764610323D.png" /></td></tr></table>
+<p>在部署企业应用程序 [mv-pam-webapp-ear] 之前，请确保数据库 MySQL 和 [dbpam_eclipselink] 已存在且已填充数据。 完成上述操作后，我们可以部署企业应用程序 [mv-pam-webapp-ear]：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000323000001764610323D.png" width="402" height="187" style="display:inline-block; margin:4px;width:10.624cm;height:4.948cm;" class="odt-zoomable" data-zoom-src="images/1000000000000323000001764610323D.png" /></td></tr></table>
 
 <ul>
   <li>在 [1] 中，企业应用程序已部署
@@ -954,18 +969,18 @@
   </li>
 </ul>
 
-<p><span style="color: #000000">在浏览器中，将显示以下页面：</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000003AC000001AA2F665EA3.png" width="470" height="213" style="display:inline-block; margin:4px;width:12.435cm;height:5.636cm;" class="odt-zoomable" data-zoom-src="images/10000000000003AC000001AA2F665EA3.png" /></td></tr></table>
+<p><span style="color: #000000">在浏览器中，会显示以下页面：</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003AC000001AA2F665EA3.png" width="470" height="213" style="display:inline-block; margin:4px;width:12.435cm;height:5.636cm;" class="odt-zoomable" data-zoom-src="images/10000000000003AC000001AA2F665EA3.png" /></td></tr></table>
 
 <ul>
   <li><span style="color: #000000">在 [1] 中，请求的 URL</span>
   </li>
-  <li><span style="color: #000000">在 [2] 中，员工列表已填充了来自 </span><i><span style="color: #000000">dbpam</span></i><span style="color: #000000"> 数据库中 [Employees] 表的条目。</span>
+  <li><span style="color: #000000">在 [2] 中，员工列表已使用数据库 </span><i><span style="color: #000000">dbpam</span></i><span style="color: #000000"> 中表 [Employes] 的数据填充。</span>
   </li>
 </ul>
 
-<p><span style="color: #000000">欢迎读者重现 Web 版本 1 中的测试。以下是一个执行示例：</span></p>
-<p><img src="images/100000000000024A00000388510FAAC0.png" width="410" height="633" style="width:10.85cm;height:16.738cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024A00000388510FAAC0.png" /></p>
+<p><span style="color: #000000">请读者重新进行Web版本1的测试。以下是一个执行示例：</span></p>
+<p><img src="images/100000000000024A00000388510FAAC0.png" width="410" height="633" style="width:10.85cm;height:16.739cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024A00000388510FAAC0.png" /></p>
 
 
 

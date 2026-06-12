@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/zh-javaee-juin-2012/i-8-aniangingonghenguihiao-spring--tomcat-uaning.html">
+        <link rel="canonical" href="https://stahe.github.io/zh-javaee-juin-2012/enengjavaingonghenguiaou.html">
       
       
-        <link rel="prev" href="anen-7---uohiuuoeiane-pam-web-ingonghengu.html">
+        <link rel="prev" href="ianie.html">
       
       
-        <link rel="next" href="i-9-anhiong-primefaces-hiian-web-eng.html">
+        <link rel="next" href="enenuoongongu.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>13. 第 8 版：将应用程序移植到 Spring / Tomcat 环境 - 使用 NetBeans IDE 和 GlassFish 应用服务器入门 Java EE</title>
+        <title>2. 分层Java应用程序架构 - 使用 NetBeans IDE 和 GlassFish 应用服务器入门 Java EE</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#13-8-spring-tomcat" class="md-skip">
+        <a href="#2-java" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              13. 第 8 版：将应用程序移植到 Spring / Tomcat 环境
+              2. 分层Java应用程序架构
             
           </span>
         </div>
@@ -327,17 +329,54 @@
       
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href="javaingonghengueenengiaou.html" class="md-nav__link">
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="enengjavaingonghenguiaou.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Java应用程序的分层架构
+    2. 分层Java应用程序架构
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="enenuoongongu.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. 本文所用工具
   
 
     
@@ -357,14 +396,14 @@
   
   
     <li class="md-nav__item">
-      <a href="enenhonghiongeongu.html" class="md-nav__link">
+      <a href="jpa-ianaoiehao-.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. 本文中使用的工具
+    4. JPA 简要介绍 
   
 
     
@@ -384,41 +423,14 @@
   
   
     <li class="md-nav__item">
-      <a href="jpa-aihu.html" class="md-nav__link">
+      <a href="anen-1spring-iaou--jpa.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. JPA ：概述
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="anen-1spring--jpa-iaou.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    5. 版本 1：Spring / JPA 架构
+    5. 版本 1：Spring 架构 / JPA
   
 
     
@@ -465,14 +477,14 @@
   
   
     <li class="md-nav__item">
-      <a href="anen-3iang-pam-ingonghenguihiao-glassfish-ingonguui.html" class="md-nav__link">
+      <a href="i-3-aniang-pam-ingonghenguihiao-glassfish-ingonguui.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. 版本 3：将 PAM 应用程序移植到 GlassFish 应用服务器
+    7. 第 3 版：将 PAM 应用程序移植到 Glassfish 应用服务器
   
 
     
@@ -492,14 +504,14 @@
   
   
     <li class="md-nav__item">
-      <a href="i-4-an---web-uuiaouhongeeuuanuui.html" class="md-nav__link">
+      <a href="i-4-an---web-uuiaouhongeeuuanuuiohi.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. 第 4 版 – Web 服务架构中的客户端/服务器
+    8. 第 4 版 – Web 服务架构中的客户端/服务器模式
   
 
     
@@ -546,14 +558,14 @@
   
   
     <li class="md-nav__item">
-      <a href="i-5-an---pam-web--jsf-ingonghengu.html" class="md-nav__link">
+      <a href="i-5-an---web-ingonghengu-pam--jsf.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. 第 5 版 - PAM Web / JSF 应用程序
+    10. 第 5 版 - Web 应用程序 PAM / JSF
   
 
     
@@ -573,14 +585,14 @@
   
   
     <li class="md-nav__item">
-      <a href="i-6-an---iang-web-engihengaoaneng-jsfejb-iaouhong.html" class="md-nav__link">
+      <a href="i-6-an---iang-web-engihengaoanengiaouhong-jsf--ejb.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. 第 6 版 - 将 Web 层集成到三层 JSF/EJB 架构中
+    11. 第 6 版 - 将 Web 层集成到三层架构中 JSF / EJB
   
 
     
@@ -600,14 +612,14 @@
   
   
     <li class="md-nav__item">
-      <a href="anen-7---uohiuuoeiane-pam-web-ingonghengu.html" class="md-nav__link">
+      <a href="i-7-an---pam-uohiuuoeian-web-ingonghengu.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. 版本 7 - 多视图/多页面的 PAM Web 应用程序
+    12. 第 7 版 - PAM 多视图/多页面 Web 应用程序
   
 
     
@@ -624,26 +636,17 @@
       
   
   
-    
   
   
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-      <a href="i-8-aniangingonghenguihiao-spring--tomcat-uaning.html" class="md-nav__link md-nav__link--active">
+    <li class="md-nav__item">
+      <a href="i-8-aniangingonghenguihiao-spring--tomcat-uaninghong.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. 第 8 版：将应用程序移植到 Spring / Tomcat 环境
+    13. 第 8 版：将应用程序移植到 Spring / Tomcat 环境中
   
 
     
@@ -652,7 +655,6 @@
   
 
       </a>
-      
     </li>
   
 
@@ -671,7 +673,7 @@
   <span class="md-ellipsis">
     
   
-    14. 第 9 版：使用 PrimeFaces 实现 Web 层
+    14. 第 9 版：使用 Primefaces 实现 Web 层
   
 
     
@@ -701,46 +703,82 @@
 
 
 
-<p><a id="refheading344871813040411"></a></p>
-<h1 id="13-8-spring-tomcat">13. <span style="color: #365f91">第 8 版：将应用程序移植到 Spring / Tomcat 环境</span></h1>
-<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
-<p><strong>问题</strong><span style="color: #000000">：参照 [</span><a href="http://tahe.developpez.com/java/primefaces"><u><span style="color: #0563c1">ref3</span></u></a><span style="color: #000000">] 中的示例“Sample Application – 02: rdvmedecins-jsf2-spring”，将前一个应用程序移植到 Spring/Tomcat/Hibernate 环境中。</span></p>
-<hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000000F000000045E51CB947.png" width="168" height="48" style="display:inline-block; margin:4px;width:4.45cm;height:1.279cm;" class="odt-zoomable" data-zoom-src="images/10000000000000F000000045E51CB947.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<p><span id="refheading87347112820228" name="refheading87347112820228" class="odt-bookmark-anchor"></span>
+<span id="architecture-en-couches" name="architecture-en-couches" class="odt-bookmark-anchor"></span></p>
+<h1 id="2-java">2. <span style="color: #365f91">分层Java应用程序架构</span></h1>
+<p>Java应用程序通常被划分为多个层，每层都有明确的职责。让我们来看一种常见的架构——三层架构：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000006E80000011C9BFD876E.png" width="680" height="109" style="display:inline-block; margin:4px;width:17.999cm;height:2.891cm;" class="odt-zoomable" data-zoom-src="images/10000000000006E80000011C9BFD876E.png" /></td></tr></table>
 
-<p><span style="color: #000000">新的 Web 应用程序是 [mv-pam-jsf2-spring-multipages]。Web 界面保持不变：</span></p>
-<p><img src="images/10000000000002200000011E684A0FF3.png" width="381" height="200" style="width:10.081cm;height:5.3cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002200000011E684A0FF3.png" /></p>
-<p><span style="color: #000000">以下是一种可能的实现方法：</span></p>
 <ul>
-  <li><span style="color: #000000">创建一个名为 [mv-pam-spring-metier] 的 [Java 应用程序] 类型的 Maven 项目，</span>
+  <li>[1]层（此处称为[ui]，即用户界面层）是通过Swing图形界面、控制台界面或Web界面与用户交互的层。 其作用是将来自用户的数据提供给 [2] 层，或者将 [2] 层提供的数据呈现给用户。
   </li>
-  <li><span style="color: #000000">添加必要的依赖项，</span>
+  <li>[2] 层（此处称为 [metier]）是应用所谓业务规则（c.a.d）的层。 应用程序的特定逻辑，无需关心所接收数据的来源，也无需关注所生成结果的去向。
   </li>
-  <li><span style="color: #000000">将之前 EJB 项目中的内容复制到新的 Spring 项目中，</span>
-  </li>
-  <li><span style="color: #000000">修复 Spring 项目中出现的任何错误，</span>
-  </li>
-  <li><span style="color: #000000">创建用于配置 JPA 层的 [persistence.xml] 文件，</span>
-  </li>
-  <li><span style="color: #000000">创建 Spring 配置文件。至此，[mv-pam-spring-metier] 项目应已正确配置。设想一个 JUnit 测试来验证这一点，</span>
-  </li>
-  <li><span style="color: #000000">创建一个类型为 [Web Application] 的 Maven 项目，</span>
-  </li>
-  <li><span style="color: #000000">添加必要的依赖项（JSF 和 [业务] 层），</span>
-  </li>
-  <li><span style="color: #000000">将上一版本的 JSF/EJB 项目中的元素复制到新的 JSF/Spring 项目中，</span>
-  </li>
-  <li><span style="color: #000000">修复出现的任何错误，</span>
-  </li>
-  <li><span style="color: #000000">将 [mv-pam-spring-metier] 项目中的 Spring 配置文件复制到 Web 项目中，</span>
-  </li>
-  <li><span style="color: #000000">在 [ApplicationData] Bean 中添加代码以实例化 Spring Bean，</span>
-  </li>
-  <li><span style="color: #000000">完成 [faces-config.xml] 配置文件，</span>
-  </li>
-  <li><span style="color: #000000">测试 Web 应用程序。</span>
+  <li>[3]层（此处称为[DAO]，即数据访问对象）负责向[2]层提供预先存储的数据（文件、数据库等）， ……），并记录 [2] 层提供的部分结果。
   </li>
 </ul>
+
+<p>实现 [DAO] 层有多种方案。让我们探讨其中几种：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000074E000001438203730E.png" width="680" height="117" style="display:inline-block; margin:4px;width:17.999cm;height:3.108cm;" class="odt-zoomable" data-zoom-src="images/100000000000074E000001438203730E.png" /></td></tr></table>
+
+<p>上述 [JDBC] 层是 Java 中用于访问数据库的标准层。它将 [DAO] 层与管理数据库的 SGBD 层进行了隔离。 理论上，无需修改 [DAO] 层的代码，即可更换 SGBD。尽管具有这一优势，API 和 JDBC 仍存在某些缺点：</p>
+<ul>
+  <li>SGBD上的所有操作都可能触发受控异常（checked）SQLException。这迫使调用方代码（此处为[DAO]层）必须使用try/catch进行包裹，从而导致代码变得相当臃肿。
+  </li>
+  <li>[DAO]层并非完全不受SGBD层的影响。例如，后者在自动生成主键值方面拥有专有方法，而[DAO]层无法忽略这些方法。 因此，在插入记录时：
+    <ul>
+      <li>在 Oracle 环境中，[DAO] 层必须先获取该记录的主键值，然后才能插入该记录。
+      </li>
+      <li>而在 SQL Server 中，[DAO] 层插入记录时，SGBD 会自动为该记录分配主键值，并将该值传递给 [DAO] 层。
+      </li>
+    </ul>
+  </li>
+</ul>
+
+<p>这些差异可通过使用存储过程来消除。在前面的示例中，[DAO]层将调用Oracle或SQL Server中的存储过程，该过程将考虑SGBD的特殊性。 这些差异将被 [DAO] 层隐藏。 然而，尽管更改 SGBD 并不意味着需要重写 [DAO] 层，但这仍然需要重写存储过程。这可能并不被视为不可逾越的障碍。</p>
+<p>人们已付出诸多努力，试图将 [DAO] 层与 SGBD 的专有部分隔离。<strong>近年来，Hibernate</strong> 在这方面提供了一个非常成功的解决方案：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000074F0000011BD92904A5.png" width="680" height="103" style="display:inline-block; margin:4px;width:17.999cm;height:2.722cm;" class="odt-zoomable" data-zoom-src="images/100000000000074F0000011BD92904A5.png" /></td></tr></table>
+
+<p>[Hibernate]层位于开发者编写的[DAO]层与[JDBC]层之间。 Hibernate 是一种 ORM（对象关系映射器），它作为一座桥梁，连接了关系型数据库的世界与 Java 操作的对象世界。 [DAO]层的开发人员不再直接接触[JDBC]层，也不再直接操作其想要利用内容的数据库表。他所看到的只是数据库的对象映射，该映射由[Hibernate]层提供。 数据库表与 [DAO] 层所操作的对象之间的桥梁主要通过两种方式建立：</p>
+<ul>
+  <li>通过 XML 类型的配置文件
+  </li>
+  <li>通过代码中的 Java 注解，该技术仅在 JDK 1.5 及更高版本中可用
+  </li>
+</ul>
+
+<p>[Hibernate] 层是一个抽象层，旨在实现尽可能高的透明度。 理想状态是，[DAO] 层的开发人员可以完全忽略自己正在与数据库打交道。如果配置关系型世界与对象世界之间桥梁的任务并非由他负责，那么这种理想状态是可行的。该桥梁的配置相当复杂，需要一定的经验积累。</p>
+<p>对象层 [4]（即 BD 的映射）被称为“持久化上下文”。 基于 Hibernate 的 [DAO] 层对持久化上下文中的对象执行持久化操作（CRUD，即创建、读取、更新、删除）， 这些操作由Hibernate转换为SQL命令，并由JDBC层执行。对于数据库查询操作（即SQL Select）， Hibernate 为开发者提供了一种 HQL 语言（Hibernate 查询语言），用于查询持久化上下文 [4]，而非直接操作 BD 本身。</p>
+<p>Hibernate 虽然广受欢迎，但掌握起来却颇具难度。人们常说它的学习曲线平缓，但实际上相当陡峭。一旦数据库中包含具有“一对多”或“多对多”关系的表，关系型数据库与对象之间的映射配置就绝非初学者所能轻易胜任。配置错误可能会导致应用程序性能不佳。</p>
+<p>鉴于 ORM 系列产品的成功， Java的创建者Sun决定通过一项名为JPA（Java Persistence API）的规范，将ORM层标准化，该规范与Java 5同期发布。 JPA规范已被多种产品实现：<strong>Hibernate</strong>、<strong>Toplink、EclipseLink、OpenJpa等。</strong>随着JPA的推出，之前的架构变为如下：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000007BC0000012E769EA268.png" width="680" height="104" style="display:inline-block; margin:4px;width:17.999cm;height:2.745cm;" class="odt-zoomable" data-zoom-src="images/10000000000007BC0000012E769EA268.png" /></td></tr></table>
+
+<p>[DAO] 层现与 JPA 规范（一组接口）进行交互。 这为开发人员带来了标准化优势。此前，如果他修改了 ORM 层，还必须修改 [DAO] 层——该层原本是为与特定的 ORM 层交互而编写的。 现在，他将编写一个 [DAO] 层，该层将与 JPA 层进行交互。 无论由何种产品实现该层，JPA层向[DAO]层展示的接口保持不变。</p>
+<p>在本文档中，我们将使用基于 JPA/Hibernate 或 JPA/EclipseLink 的 [DAO] 层。 此外，我们将使用 Spring 2.8 框架来将这些层相互关联。</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000008410000017C07262FF8.png" width="680" height="122" style="display:inline-block; margin:4px;width:17.999cm;height:3.237cm;" class="odt-zoomable" data-zoom-src="images/10000000000008410000017C07262FF8.png" /></td></tr></table>
+
+<p>Spring 的主要优势在于它允许通过配置而非代码来连接各层。因此，如果 JPA / Hibernate 实现需要替换为不包含 JPA 的 Hibernate 实现，例如因为应用程序运行在 JDK 1.4 环境中，而该环境不支持 JPA， [DAO] 层的实现变更不会影响 [métier] 层的代码。只需修改将各层相互关联的 Spring 配置文件即可。</p>
+<p>在 Java EE 5 中，还有另一种解决方案：使用 EJB3（企业级 Java Bean 3.0 版本）来实现 [metier] 和 [DAO] 层：</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000008360000018F24F4901E.png" width="680" height="129" style="display:inline-block; margin:4px;width:17.999cm;height:3.417cm;" class="odt-zoomable" data-zoom-src="images/10000000000008360000018F24F4901E.png" /></td></tr></table>
+
+<p>我们将看到，该方案与使用 Spring 的方案并无太大差异。Java 环境可在所谓的应用服务器中使用，例如 <em>Sun Application Server（Glassfish）、 JBoss Application Server、Oracle Container for Java（OC4J）</em>等。应用服务器本质上即Web应用服务器。此外，还存在所谓的“独立”环境（EE 5）， 这类环境可在应用服务器之外使用，例如 JBoss、EJB3 或 OpenEJB。</p>
+<p>在 EE5 环境中，各层由名为 EJB（企业 Java Bean）的对象实现。 在 EE 的早期版本中，EJB（EJB 2.x）被认为难以实现、难以测试，有时性能也不佳。 EJB2.x“实体”与EJB2.x“会话”有所区别。 简而言之，EJB2.x“实体”是数据库表中某行数据的映射，而EJB2.x“会话”则是用于实现多层架构中[metier]、 [DAO] 层。 针对使用 EJB 实现的层所提出的主要批评之一是，它们仅可在 EJB 容器内使用，而该容器是由 EE 环境提供的服务。 该环境的部署比 SE（标准版）环境更为复杂，这可能会  使开发人员不愿频繁进行测试。 不过，也有一些Java开发环境通过自动将EJB部署到服务器上，从而简化了应用服务器的使用： <em>Eclipse、NetBeans、JDeveloper、IntelliJ、IDEA</em>。本文将使用 <em>NetBeans 6.8</em> 和 <em>GlassFish v3</em> 应用服务器。</p>
+<p><strong>Spring</strong>框架的诞生正是为了应对EJB2的复杂性。Spring在SE环境中提供了大量通常由EE环境提供的服务。 例如在“数据持久化”部分，Spring 提供了应用程序所需的连接池和事务管理器。Spring 的出现促进了单元测试文化的兴起，在 SE 环境中，单元测试的实施比在 EE 环境中更为简便。 Spring 允许通过经典的 Java 对象（POJO，即 Plain Old/Ordinary Java Object）来实现应用程序的各层，从而支持在其他场景中复用这些对象。  最后，它能够相当透明地集成许多第三方工具，特别是持久化工具，如 Hibernate、EclipseLink、Ibatis 等。  </p>
+<p>Java EE5 的设计旨在弥补 EJB2 规范中的不足。 EJB 和 2.x 已演变为 EJB3。 这些是带有注释标记的 POJOs，当它们位于 EJB3 容器内时，这些注释会使其成为特殊对象。 在此容器中，EJB3 将能够利用容器的服务（连接池、事务管理器等）。 在 EJB3 容器之外，EJB3 便成为一个普通的 Java 对象。其 EJB 注解将被忽略。</p>
+<p>上文中，我们将 Spring 和 EJB3 容器作为多层架构的潜在基础设施（框架）进行了展示。正是这一基础设施将提供我们所需的服务：连接池和事务管理器。</p>
+<ul>
+  <li>在 Spring 框架下，各层将通过 POJOs 实现。这些 POJOs 将通过依赖注入访问 Spring 的服务（连接池、事务管理器）：在构建这些 POJOs 时，Spring 会向其中注入所需服务的引用。
+  </li>
+  <li>在 EJB3 容器中，各层将通过 EJB 实现。 使用 EJB3 实现的分层架构与使用 Spring 实例化的 POJO 实现的分层架构差异不大。两者之间存在许多相似之处。
+  </li>
+</ul>
+
+<ul>
+  <li>最后，我们将展示一个多层Web应用程序的示例：
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000082A000001A616D6D841.png" width="680" height="137" style="display:inline-block; margin:4px;width:17.999cm;height:3.634cm;" class="odt-zoomable" data-zoom-src="images/100000000000082A000001A616D6D841.png" /></td></tr></table>
 
 
 
